@@ -1,0 +1,6 @@
+echo "*.pb" >> .gitignore
+echo "*.caffemodel" >> .gitignore
+echo "*.onnx" >> .gitignore
+echo "temp_ans/" >> .gitignore
+echo ".idea/" >> .gitignore
+echo "__pycache__/" >> .gitignore
